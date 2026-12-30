@@ -114,11 +114,46 @@ streamlit run main.py
 
 ## 📊 Visualizations
 
-![Loan to income ratio by default](images/loan_to_income.png)
-![Delinquency ratio by default](images/delinquency_ratio.png)
-![Correlation heatmap](images/correlation_heatmap.png)
-![ROC curve](images/roc_curve.png)
-![Feature importance](images/feature_importance.png)
+### Exploratory Data Analysis
+
+**Boxplots of continuous variables (outlier check)**
+![Boxplots](images/01_boxplots_continuous.png)
+
+**Distributions of continuous variables**
+![Histograms](images/02_histograms_continuous.png)
+
+**Age by default status**
+![Age KDE](images/03_age_kde.png)
+
+**All continuous variables by default status**
+![KDE all variables](images/04_kde_all_continuous.png)
+
+### Engineered Features
+
+**Loan to income ratio by default status**
+![Loan to income](images/05_loan_to_income_kde.png)
+
+**Delinquency ratio by default status**
+![Delinquency ratio](images/06_delinquency_ratio_kde.png)
+
+**Average DPD per delinquency by default status**
+![Avg DPD](images/07_avg_dpd_kde.png)
+
+### Feature Selection
+
+**Correlation heatmap of numeric features**
+![Correlation heatmap](images/08_correlation_heatmap.png)
+
+**Logistic Regression coefficients (baseline model)**
+![Baseline coefficients](images/09_logistic_coefficients_baseline.png)
+
+### Model Evaluation
+
+**ROC curve (final model)**
+![ROC curve](images/10_roc_curve.png)
+
+**Feature importance (final model)**
+![Feature importance](images/11_feature_importance_final.png)
 
 ## 🖥️ Streamlit App
 **Inputs:** age, income, loan amount, loan tenure, average DPD, delinquency ratio, credit utilization ratio, open loan accounts, residence type, loan purpose and loan type.
